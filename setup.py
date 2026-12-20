@@ -1,12 +1,12 @@
 import setuptools
 
 setuptools.setup(name="librespot",
-                 version="0.0.16",
-                 description="Open Source Spotify Client",
+                 version="0.0.16.1",
+                 description="Open Source Spotify Client - Fork",
                  long_description=open("README.md").read(),
                  long_description_content_type="text/markdown",
-                 author="kokarare1212",
-                 url="https://github.com/kokarare1212/librespot-python",
+                 author="LardArseFellowship",
+                 url="https://github.com/brecciasf/librespot-python/",
                  license="Apache-2.0",
                  packages=setuptools.find_packages("."),
                  install_requires=open("requirements.txt").read().splitlines(),
